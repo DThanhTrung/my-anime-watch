@@ -1910,6 +1910,18 @@
         "dub": "https://megaplay.buzz/stream/s-2/245646/dub"
       },
       "updated_at": "2026-11-28 03:36:07"
+    },
+    {
+      "id": 143697,
+      "title": "Episode 160",
+      "jp_title": "Episode 160",
+      "number": 160,
+      "episode_embed_id": "297016",
+      "embed_url": {
+        "sub": "https://megaplay.buzz/stream/s-2/297016/sub",
+        "dub": "https://megaplay.buzz/stream/s-2/297016/dub"
+      },
+      "updated_at": "2026-12-05 03:50:38"
     }
   ]
 }
